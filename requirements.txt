@@ -1,5 +1,6 @@
 streamlit
 joblib
+pathlib
 scikit-learn
 numpy
 scipy
